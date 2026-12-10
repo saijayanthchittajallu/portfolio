@@ -1,0 +1,1090 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Sai Jayanth Chittajallu — Healthcare Analytics Portfolio</title>
+    <meta name="description" content="Portfolio of Sai Jayanth Chittajallu, Analytics Developer specializing in Epic Clarity, enterprise ETL and clinical BI — featuring the Complex Risk Score Assessment project." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+
+      :root {
+        --bg: #f4f7f9;
+        --surface: #ffffff;
+        --surface-2: #eaf1f4;
+        --ink: #10222f;
+        --ink-2: #41586a;
+        --ink-3: #71879a;
+        --line: #d7e1e8;
+        --teal: #0b7a75;
+        --teal-soft: #d9efed;
+        --coral: #c94f2e;
+        --coral-soft: #fbe7df;
+        --navy: #0e2a3f;
+        --navy-ink: #eaf3f8;
+        --navy-ink-2: #a9c3d4;
+        --gold: #e9a13b;
+        --shadow: 0 10px 30px rgba(14, 42, 63, 0.08);
+        --radius: 16px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #08141d;
+          --surface: #0e2231;
+          --surface-2: #12303f;
+          --ink: #e8f1f6;
+          --ink-2: #a9bfcd;
+          --ink-3: #7d97a9;
+          --line: #1e3a4d;
+          --teal: #2fb3ab;
+          --teal-soft: #10393c;
+          --coral: #ef7a52;
+          --coral-soft: #40231a;
+          --navy: #0a1e2e;
+          --navy-ink: #eaf3f8;
+          --navy-ink-2: #a9c3d4;
+          --gold: #e9a13b;
+          --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        * { transition: none !important; animation: none !important; }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3 { font-family: "Sora", "Manrope", sans-serif; line-height: 1.15; margin: 0; }
+      .mono { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+      a { color: var(--teal); }
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background: var(--navy);
+        color: var(--navy-ink);
+        padding: 56px 0 0;
+        overflow: hidden;
+      }
+      .hero .role-line {
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 0.82rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin: 0 0 14px;
+      }
+      .hero h1 {
+        font-size: clamp(2.3rem, 6vw, 3.9rem);
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        max-width: 14ch;
+      }
+      .hero .lede {
+        margin: 20px 0 0;
+        font-size: clamp(1.02rem, 2.4vw, 1.2rem);
+        color: var(--navy-ink-2);
+        max-width: 62ch;
+      }
+      .hero .lede strong { color: var(--navy-ink); font-weight: 700; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+      .btn {
+        display: inline-flex; align-items: center; gap: 9px;
+        min-height: 46px; padding: 10px 20px;
+        border-radius: 999px; border: 1px solid transparent;
+        font-family: "Manrope", sans-serif; font-weight: 700; font-size: 0.95rem;
+        text-decoration: none; cursor: pointer;
+        transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn-primary { background: var(--gold); color: #221503; }
+      .btn-primary:hover { background: #f2b354; }
+      .btn-ghost { background: transparent; color: var(--navy-ink); border-color: rgba(234, 243, 248, 0.35); }
+      .btn-ghost:hover { border-color: rgba(234, 243, 248, 0.8); }
+      .btn svg { width: 17px; height: 17px; flex: none; }
+      .hero-meta {
+        display: flex; flex-wrap: wrap; gap: 8px 26px;
+        margin-top: 26px; padding-bottom: 34px;
+        font-size: 0.92rem; color: var(--navy-ink-2);
+      }
+      .hero-meta span { display: inline-flex; align-items: center; gap: 8px; }
+      .hero-meta svg { width: 15px; height: 15px; color: var(--gold); flex: none; }
+      .hero-stats {
+        display: grid; grid-template-columns: repeat(4, 1fr);
+        border-top: 1px solid rgba(234, 243, 248, 0.14);
+      }
+      .hero-stat { padding: 20px 18px 24px; border-left: 1px solid rgba(234, 243, 248, 0.14); }
+      .hero-stat:first-child { border-left: none; padding-left: 0; }
+      .hero-stat .num {
+        font-family: "Sora", sans-serif; font-weight: 700;
+        font-size: clamp(1.35rem, 3.4vw, 1.9rem); color: var(--navy-ink);
+      }
+      .hero-stat .lbl { font-size: 0.82rem; color: var(--navy-ink-2); margin-top: 2px; line-height: 1.45; }
+
+      /* ---------- Sections ---------- */
+      section { padding: 54px 0 6px; }
+      .sec-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 8px; }
+      .sec-head h2 { font-size: clamp(1.5rem, 3.6vw, 2rem); font-weight: 700; letter-spacing: -0.01em; }
+      .sec-head .sec-tag {
+        font-family: "IBM Plex Mono", monospace; font-size: 0.75rem;
+        letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal);
+        white-space: nowrap;
+      }
+      .sec-sub { color: var(--ink-2); max-width: 68ch; margin: 6px 0 26px; }
+
+      /* ---------- Featured project ---------- */
+      .project {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        padding: clamp(22px, 4vw, 38px);
+      }
+      .project-top { display: flex; flex-wrap: wrap; gap: 18px; justify-content: space-between; align-items: flex-start; }
+      .project h3 { font-size: clamp(1.3rem, 3vw, 1.65rem); font-weight: 700; max-width: 26ch; }
+      .project .org { color: var(--ink-2); font-weight: 600; margin-top: 6px; font-size: 0.98rem; }
+      .auc-badge {
+        background: var(--navy); color: var(--navy-ink);
+        border-radius: 12px; padding: 14px 20px; text-align: center; flex: none;
+      }
+      .auc-badge .auc-num { font-family: "Sora", sans-serif; font-size: 1.9rem; font-weight: 800; color: var(--gold); line-height: 1; }
+      .auc-badge .auc-lbl { font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--navy-ink-2); margin-top: 5px; }
+      .project p.desc { color: var(--ink-2); max-width: 74ch; margin: 16px 0 0; }
+      .project p.desc strong { color: var(--ink); }
+      .auc-plain {
+        margin-top: 18px;
+        background: var(--bg);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 16px 18px;
+      }
+      .auc-plain-label {
+        font-family: "Sora", sans-serif;
+        font-weight: 700;
+        font-size: 0.92rem;
+        color: var(--ink);
+      }
+      .auc-plain p { margin: 6px 0 0; color: var(--ink-2); max-width: 74ch; }
+      .auc-plain p strong { color: var(--ink); }
+
+      .chart-head {
+        display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between;
+        margin: 30px 0 6px;
+      }
+      .chart-title { font-family: "Sora", sans-serif; font-weight: 600; font-size: 1.02rem; }
+      .toggle { display: inline-flex; background: var(--surface-2); border-radius: 999px; padding: 4px; gap: 4px; }
+      .toggle button {
+        border: none; background: transparent; color: var(--ink-2);
+        font-family: "Manrope", sans-serif; font-weight: 700; font-size: 0.86rem;
+        padding: 8px 16px; min-height: 38px; border-radius: 999px; cursor: pointer;
+      }
+      .toggle button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 5px rgba(14, 42, 63, 0.18); }
+      .legend { display: flex; flex-wrap: wrap; gap: 18px; margin: 8px 0 4px; font-size: 0.88rem; color: var(--ink-2); }
+      .legend span { display: inline-flex; align-items: center; gap: 8px; }
+      .swatch { width: 13px; height: 13px; border-radius: 4px; display: inline-block; }
+      .sw-low { background: var(--teal); }
+      .sw-high { background: var(--coral); }
+      .chart-box { width: 100%; }
+      .chart-box svg { width: 100%; height: auto; display: block; }
+      .chart-note { font-size: 0.85rem; color: var(--ink-3); margin-top: 6px; }
+      .chart-note .mono { font-size: 0.82rem; }
+
+      .outcome-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 24px; }
+      .outcome {
+        border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px;
+        background: var(--bg);
+      }
+      .outcome .mult { font-family: "Sora", sans-serif; font-weight: 800; font-size: 1.55rem; color: var(--coral); line-height: 1; }
+      .outcome .name { font-weight: 700; font-size: 0.92rem; margin-top: 7px; }
+      .outcome .detail { font-size: 0.83rem; color: var(--ink-2); margin-top: 2px; }
+
+      .methods { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+      .chip {
+        font-size: 0.84rem; font-weight: 600;
+        background: var(--teal-soft); color: var(--ink);
+        border-radius: 999px; padding: 7px 14px;
+      }
+      .impact { margin-top: 26px; border-top: 1px solid var(--line); padding-top: 22px; }
+      .impact h4 { font-family: "Sora", sans-serif; font-size: 1rem; margin: 0 0 12px; }
+      .impact-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 26px; margin: 0; padding: 0; list-style: none; }
+      .impact-grid li { display: flex; gap: 10px; color: var(--ink-2); font-size: 0.95rem; }
+      .impact-grid li svg { width: 17px; height: 17px; color: var(--teal); flex: none; margin-top: 4px; }
+      .impact-grid li strong { color: var(--ink); }
+      .how-used {
+        margin-top: 22px;
+        background: var(--bg);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 16px 18px;
+      }
+      .how-used h4 { font-family: "Sora", sans-serif; font-size: 0.95rem; margin: 0; }
+      .how-used-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; padding: 0; list-style: none; }
+      .how-used-list li {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+        padding: 7px 13px; font-size: 0.88rem; color: var(--ink-2);
+      }
+      .how-used-list li strong { color: var(--ink); }
+      .how-used p { margin: 12px 0 0; font-size: 0.92rem; color: var(--ink-2); max-width: 74ch; }
+      .how-used p strong { color: var(--ink); }
+
+      /* ---------- Second project ---------- */
+      .project-2 { margin-top: 20px; box-shadow: none; }
+      .project-2 h3 { font-size: 1.25rem; }
+      .feat-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 18px; }
+      .feat { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+      .feat .feat-t { font-weight: 800; font-size: 0.95rem; display: flex; align-items: center; gap: 9px; }
+      .feat .feat-t svg { width: 18px; height: 18px; color: var(--teal); flex: none; }
+      .feat p { margin: 8px 0 0; font-size: 0.9rem; color: var(--ink-2); }
+
+      /* ---------- Case studies ---------- */
+      .case-list { display: flex; flex-direction: column; gap: 20px; }
+      .case-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(22px, 3.5vw, 32px); }
+      .case-head { display: flex; flex-wrap: wrap; gap: 10px 16px; justify-content: space-between; align-items: flex-start; }
+      .case-num { font-family: "IBM Plex Mono", monospace; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--teal); font-weight: 600; }
+      .case-card h3 { font-size: 1.22rem; font-weight: 700; margin-top: 6px; max-width: 52ch; }
+      .case-focus { font-size: 0.88rem; color: var(--ink-2); font-weight: 600; margin-top: 5px; }
+      .case-status { font-size: 0.8rem; font-weight: 700; background: var(--teal-soft); border-radius: 999px; padding: 6px 13px; white-space: nowrap; }
+      .case-status.warn { background: var(--coral-soft); }
+      .case-card p.body { color: var(--ink-2); margin: 14px 0 0; max-width: 74ch; font-size: 0.96rem; }
+      .case-card p.body strong { color: var(--ink); }
+      .case-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 28px; margin-top: 18px; }
+      .case-cols h4, .case-full h4 { font-family: "Sora", sans-serif; font-size: 0.92rem; margin: 0 0 8px; }
+      .case-cols ul { margin: 0; padding: 0 0 0 18px; color: var(--ink-2); font-size: 0.93rem; }
+      .case-cols li { margin-top: 4px; }
+      .case-cols li::marker { color: var(--teal); }
+      .case-full { margin-top: 18px; }
+      .data-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin-top: 4px; }
+      .data-table th, .data-table td { text-align: left; padding: 9px 12px; border-top: 1px solid var(--line); }
+      .data-table thead th { border-top: none; font-family: "Sora", sans-serif; font-size: 0.84rem; color: var(--ink-2); }
+      .data-table td.num, .data-table th.num { text-align: right; font-family: "IBM Plex Mono", monospace; font-size: 0.88rem; }
+      .data-table td.num { font-weight: 600; }
+      .stat-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+      .stat-pill { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 10px 16px; }
+      .stat-pill .sv { font-family: "Sora", sans-serif; font-weight: 800; font-size: 1.15rem; color: var(--teal); line-height: 1.1; }
+      .stat-pill .sv.coral { color: var(--coral); }
+      .stat-pill .sl { font-size: 0.8rem; color: var(--ink-2); font-weight: 600; }
+      .case-note { font-size: 0.86rem; color: var(--ink-3); margin-top: 12px; }
+      .case-note .mono { font-size: 0.84rem; }
+      @media (max-width: 760px) { .case-cols { grid-template-columns: 1fr; } }
+
+      /* ---------- Experience ---------- */
+      .timeline { position: relative; margin-top: 10px; }
+      .tl-item { display: grid; grid-template-columns: 170px 1fr; gap: 22px; padding: 20px 0; border-top: 1px solid var(--line); }
+      .tl-item:first-child { border-top: none; }
+      .tl-when { font-family: "IBM Plex Mono", monospace; font-size: 0.84rem; color: var(--ink-3); padding-top: 3px; }
+      .tl-body h3 { font-size: 1.12rem; font-weight: 700; }
+      .tl-body .tl-org { font-weight: 700; color: var(--teal); font-size: 0.95rem; margin-top: 2px; }
+      .tl-body p { color: var(--ink-2); margin: 8px 0 0; max-width: 68ch; font-size: 0.96rem; }
+      .progression { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; font-size: 0.9rem; font-weight: 700; }
+      .progression .step { background: var(--surface-2); border-radius: 8px; padding: 7px 13px; }
+      .progression .arrow { color: var(--ink-3); font-weight: 400; }
+      .tl-duties { margin: 10px 0 0; padding: 0 0 0 18px; color: var(--ink-2); font-size: 0.95rem; }
+      .tl-duties li { margin-top: 5px; }
+      .tl-duties li::marker { color: var(--teal); }
+      .metrics-head { font-family: "Sora", sans-serif; font-size: 1.05rem; font-weight: 700; margin: 32px 0 6px; }
+      .metrics-sub { color: var(--ink-2); font-size: 0.95rem; margin: 0 0 16px; max-width: 68ch; }
+      .metrics-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+      .metric { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+      .metric .m-num { font-family: "Sora", sans-serif; font-weight: 800; font-size: 1.7rem; line-height: 1; color: var(--teal); }
+      .metric .m-num.coral { color: var(--coral); }
+      .metric .m-lbl { font-weight: 700; font-size: 0.92rem; margin-top: 8px; line-height: 1.4; }
+      .metric .m-detail { font-size: 0.84rem; color: var(--ink-2); margin-top: 3px; line-height: 1.5; }
+
+      /* ---------- Skills ---------- */
+      .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; align-items: start; }
+      .skill-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; }
+      .skill-card h3 { font-size: 1.02rem; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+      .skill-card h3 svg { width: 19px; height: 19px; color: var(--teal); flex: none; }
+      .skill-card ul { list-style: none; margin: 14px 0 0; padding: 0; }
+      .skill-card li { display: flex; justify-content: space-between; gap: 14px; padding: 8px 0; border-top: 1px solid var(--line); font-size: 0.95rem; }
+      .skill-card li:first-child { border-top: none; }
+      .skill-card li .yrs { font-family: "IBM Plex Mono", monospace; font-size: 0.82rem; color: var(--ink-3); white-space: nowrap; padding-top: 2px; }
+
+      /* ---------- Certs & education ---------- */
+      .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+      .plain-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; }
+      .plain-card h3 { font-size: 1.02rem; font-weight: 700; margin-bottom: 6px; }
+      .plain-card ul { list-style: none; margin: 0; padding: 0; }
+      .plain-card li { padding: 12px 0; border-top: 1px solid var(--line); }
+      .plain-card li:first-child { border-top: none; }
+      .plain-card .item-t { font-weight: 700; font-size: 0.97rem; }
+      .plain-card .item-s { color: var(--ink-2); font-size: 0.88rem; margin-top: 1px; }
+
+      /* ---------- Contact ---------- */
+      .contact-band {
+        margin: 60px 0 54px;
+        background: var(--navy); color: var(--navy-ink);
+        border-radius: var(--radius);
+        padding: clamp(26px, 5vw, 44px);
+        display: flex; flex-wrap: wrap; gap: 22px; align-items: center; justify-content: space-between;
+      }
+      .contact-band h2 { font-size: clamp(1.4rem, 3.4vw, 1.9rem); font-weight: 700; max-width: 22ch; }
+      .contact-band p { color: var(--navy-ink-2); margin: 8px 0 0; max-width: 52ch; font-size: 0.97rem; }
+      .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+      .copy-note { font-size: 0.85rem; color: var(--gold); min-height: 1.3em; margin-top: 10px; font-weight: 600; }
+
+
+      .page-nav { display: flex; flex-wrap: wrap; gap: 8px; padding: 22px 0 0; }
+      .page-nav a { font-size: 0.88rem; font-weight: 700; text-decoration: none; color: var(--ink-2); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 8px 15px; }
+      .page-nav a:hover { color: var(--teal); border-color: var(--teal); }
+      footer { padding: 0 0 34px; color: var(--ink-3); font-size: 0.85rem; }
+      footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 20px; }
+
+      @media (max-width: 760px) {
+        .hero { padding-top: 42px; }
+        .hero-stats { grid-template-columns: repeat(2, 1fr); }
+        .hero-stat { padding: 16px 14px 18px; }
+        .hero-stat:nth-child(3) { border-left: none; padding-left: 0; }
+        .outcome-grid { grid-template-columns: repeat(2, 1fr); }
+        .feat-list { grid-template-columns: 1fr; }
+        .skills-grid, .two-col { grid-template-columns: 1fr; }
+        .impact-grid { grid-template-columns: 1fr; }
+        .tl-item { grid-template-columns: 1fr; gap: 4px; }
+        .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+        .metric { padding: 14px; }
+        .metric .m-num { font-size: 1.35rem; }
+        section { padding-top: 44px; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ================= HERO ================= -->
+    <header class="hero">
+      <div class="wrap">
+        <p class="role-line">Healthcare Analytics · Epic Clarity · Clinical BI</p>
+        <h1>Sai Jayanth Chittajallu</h1>
+        <p class="lede">
+          Analytics Developer at <strong>Northwestern Medicine</strong> since 2021 and the team's subject-matter
+          expert for Epic data. I build the Epic Clarity pipelines, enterprise ETL and executive BI that clinical,
+          compliance and product leaders rely on — and I evaluate the risk models behind them statistically.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:saijayanthchittajallu@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            Email me
+          </a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/sai-jayanth-chittajallu-a6a375161" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+            LinkedIn
+          </a>
+          <a class="btn btn-ghost" href="assets/sai-jayanth-chittajallu-resume.pdf" download="Sai-Jayanth-Chittajallu-Resume.pdf">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download resume (PDF)
+          </a>
+          <a class="btn btn-ghost" href="#risk-score">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15v3M12 10v8M17 6v12"/></svg>
+            See the featured project
+          </a>
+        </div>
+        <div class="hero-meta">
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Dallas, Texas
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+            Targeting Senior Analytics Developer roles
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            At Northwestern Medicine since April 2021
+          </span>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="num">5 yrs</div>
+            <div class="lbl">SQL — pipelines, optimization, Epic Clarity</div>
+          </div>
+          <div class="hero-stat">
+            <div class="num" style="font-size: clamp(1.15rem, 2.8vw, 1.6rem); white-space: nowrap;">ROC-AUC 0.82</div>
+            <div class="lbl">Risk-score accuracy in the featured project — it ranked a patient who was readmitted above one who was not 82% of the time</div>
+          </div>
+          <div class="hero-stat">
+            <div class="num">3 roles</div>
+            <div class="lbl">Intern → Consultant → Developer, one health system</div>
+          </div>
+          <div class="hero-stat">
+            <div class="num">3 certs</div>
+            <div class="lbl">Power BI · Epic Clarity · Epic Caboodle data models</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <nav class="page-nav" aria-label="On this page">
+        <a href="#risk-score">Featured project</a>
+        <a href="#selected-work">Selected work</a>
+        <a href="#ai">AI project</a>
+        <a href="#experience">Experience &amp; impact</a>
+        <a href="#skills">Skills</a>
+        <a href="#credentials">Credentials</a>
+      </nav>
+
+
+      <!-- ================= FEATURED PROJECT ================= -->
+      <section id="risk-score" aria-labelledby="risk-h">
+        <div class="sec-head">
+          <span class="sec-tag">Featured project</span>
+          <h2 id="risk-h">Predictive analytics, held to a statistical standard</h2>
+        </div>
+        <p class="sec-sub">A risk score is only useful if it actually separates the patients who will deteriorate from those who won't. This project tested one — end to end.</p>
+
+        <article class="project">
+          <div class="project-top">
+            <div>
+              <h3>Complex Risk Score Assessment — Predictive Analytics &amp; Clinical Decision Support</h3>
+              <p class="org">Northwestern Medicine · Presented to physicians</p>
+            </div>
+            <div class="auc-badge">
+              <div class="auc-num">0.82</div>
+              <div class="auc-lbl">ROC-AUC · Readmission prediction</div>
+            </div>
+          </div>
+
+          <p class="desc">
+            A statistical evaluation of whether a complex risk score genuinely predicts <strong>hospital readmissions
+            and adverse outcomes</strong>. Patients were stratified into low, moderate and high risk groups, and each
+            group's real outcomes were compared — descriptive statistics, correlation analysis, logistic regression
+            and chi-square testing, with ROC-AUC measuring how well the score discriminates.
+            <strong>Every high-vs-low difference below is significant at p &lt; 0.05.</strong>
+            This was an evaluation of an existing risk score — not development of the underlying risk-score algorithm.
+          </p>
+
+          <div class="auc-plain" aria-label="What the 0.82 score means in plain language">
+            <div class="auc-plain-label">What 0.82 means, in plain language</div>
+            <p>Take 100 pairs of patients, where one was readmitted and one was not — the score picked the readmitted patient correctly <strong>82 times out of 100</strong>. A perfect score would be 100 out of 100 (1.00), while guessing would be about 50 out of 100 (0.50).</p>
+          </div>
+
+          <div class="chart-head">
+            <div class="chart-title" id="chart-title">Outcome rates by risk group</div>
+            <div class="toggle" role="group" aria-label="Chart view">
+              <button type="button" id="btn-rates" aria-pressed="true">Rates (%)</button>
+              <button type="button" id="btn-rr" aria-pressed="false">Relative risk (×)</button>
+            </div>
+          </div>
+          <div class="legend" id="chart-legend">
+            <span><span class="swatch sw-low"></span>Low-risk group</span>
+            <span><span class="swatch sw-high"></span>High-risk group</span>
+          </div>
+          <div class="chart-box" id="chart-box" role="img" aria-label="Bar chart comparing outcomes for high-risk versus low-risk patients: 30-day readmissions 24% versus 8%, mortality 12% versus 3%, inpatient admissions 42% versus 15%, ED visits 45% versus 18%."></div>
+          <p class="chart-note" id="chart-note">Rates are the share of patients in each risk group experiencing the outcome. All four comparisons: <span class="mono">p &lt; 0.05</span>.</p>
+
+          <div class="methods" aria-label="Methods used">
+            <span class="chip">Logistic regression</span>
+            <span class="chip">ROC-AUC</span>
+            <span class="chip">Risk stratification</span>
+            <span class="chip">Chi-square testing</span>
+            <span class="chip">Correlation analysis</span>
+            <span class="chip">Descriptive statistics</span>
+            <span class="chip">Epic Clarity data</span>
+          </div>
+
+          <div class="impact">
+            <h4>What the findings were used for</h4>
+            <ul class="impact-grid">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+                <span><strong>Early identification</strong> — flag high-risk patients before the readmission, not after.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                <span><strong>Care coordination</strong> — give care teams a shared, evidence-based view of who needs them most, and target proactive intervention and follow-up where the score says risk concentrates.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="how-used">
+            <h4>How it was used</h4>
+            <ul class="how-used-list" aria-label="Risk bands and follow-up windows">
+              <li><strong>Low</strong> &lt;17</li>
+              <li><strong>Moderate</strong> 17–&lt;26 · 14-day follow-up window</li>
+              <li><strong>High</strong> 26–100 · 7-day follow-up window</li>
+            </ul>
+            <p>Boundary finding: a discrepancy at a score of <strong>26</strong>, which a proposed FY27 specification classified differently from the existing logic.</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- ================= CASE STUDIES ================= -->
+      <section id="selected-work" aria-labelledby="cases-h">
+        <div class="sec-head">
+          <span class="sec-tag">Case studies</span>
+          <h2 id="cases-h">Selected work</h2>
+        </div>
+        <p class="sec-sub">Enterprise clinical data engineering at Northwestern Medicine — readmissions, HEDIS and cloud extraction.</p>
+
+        <div class="case-list">
+
+          <article class="case-card">
+            <div class="case-head">
+              <div>
+                <div class="case-num">Project 1 · Readmissions</div>
+                <h3>Enterprise Readmissions &amp; Timely Follow-Up Analytics</h3>
+                <p class="case-focus">Advanced SQL engineering · Clinical quality measurement · Enterprise reporting</p>
+              </div>
+              <span class="case-status">FY27 updates in progress</span>
+            </div>
+            <p class="body">Developed and enhanced the enterprise Timely Follow-Up and Readmissions reporting framework — a complex <strong>SQL Server stored procedure</strong> built on CTEs, temp tables, multi-source joins, window functions, <span class="mono">ROW_NUMBER()</span> encounter prioritization and conditional aggregation, integrating inpatient discharges, external encounters, attribution data and clinical risk classifications.</p>
+            <div class="case-full">
+              <h4>CPT impact analysis — six ophthalmology CPT codes added</h4>
+              <table class="data-table">
+                <thead><tr><th>Measurement</th><th class="num">Result</th></tr></thead>
+                <tbody>
+                  <tr><td>Original numerator</td><td class="num">18,904</td></tr>
+                  <tr><td>Updated numerator</td><td class="num">18,858</td></tr>
+                  <tr><td>Net difference</td><td class="num">−46</td></tr>
+                  <tr><td>Percentage change</td><td class="num">−0.24%</td></tr>
+                </tbody>
+              </table>
+              <p class="case-note">Adding codes intended to expand qualifying encounters unexpectedly <em>reduced</em> the numerator. A possible explanation is encounter prioritization: CPT eligibility changes which encounter <span class="mono">ROW_NUMBER()</span> selects. Clinical measure changes require regression analysis, not just code updates.</p>
+              <p class="case-note">Scheduling timing in the same TFUPD population: <strong>7,385</strong> follow-ups were scheduled before discharge vs <strong>6,520</strong> after.</p>
+            </div>
+            <div class="case-cols">
+              <div>
+                <h4>Engineering scope</h4>
+                <ul>
+                  <li>Denominator and numerator calculations across multiple eligibility populations</li>
+                  <li>Provider specialty and place-of-service restrictions</li>
+                  <li>CASE expressions and date-window calculations for risk-based follow-up</li>
+                </ul>
+              </div>
+              <div>
+                <h4>FY27 measure updates</h4>
+                <ul>
+                  <li>Risk-specific readmission exclusions</li>
+                  <li>Changes to specialty exclusion criteria and qualifying follow-up logic</li>
+                  <li>Comparison of existing logic against a new 7-Day Follow-Up specification</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-head">
+              <div>
+                <div class="case-num">Project 2 · HEDIS</div>
+                <h3>Multi-Payer HEDIS Supplemental Data Engineering</h3>
+                <p class="case-focus">Healthcare quality analytics · Clinical data integration · Cloud migration readiness</p>
+              </div>
+              <span class="case-status">4 payer organizations</span>
+            </div>
+            <p class="body">Engineered and reviewed supplemental HEDIS measure reporting across <strong>four major payers — BCBS, Humana, UnitedHealthcare and Aetna</strong> — reconciling payer-specific measure definitions, clinical code lists, eligibility criteria and reporting periods, and assessing data-source behavior for cloud migration.</p>
+            <div class="stat-row">
+              <div class="stat-pill"><div class="sv">12-month</div><div class="sl">Rolling measurement period</div></div>
+              <div class="stat-pill"><div class="sv">24-month</div><div class="sl">Clinical lookbacks</div></div>
+            </div>
+            <div class="case-cols">
+              <div>
+                <h4>Spotlight — Eye Exam for Diabetics (EED)</h4>
+                <ul>
+                  <li>Patient eligibility and identity mapping with patient- and encounter-level deduplication</li>
+                  <li>Distinguished hardcoded <strong>CPT/HCPCS value sets</strong> from the Ambulatory Quality diagnosis grouper</li>
+                  <li>Positive / negative screening-result classification — including investigating qualifying procedures that received no result under the existing CASE logic</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Cloud migration assessment</h4>
+                <ul>
+                  <li>Reviewed source lineage for the transition from Ambulatory Quality sources to <strong>cloud Epic Clarity</strong></li>
+                  <li>Documented that direct Clarity-sourced data was expected to remain consistent following migration</li>
+                  <li>Identified where payer-specific logic could be aligned</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-head">
+              <div>
+                <div class="case-num">Project 3 · Cloud Data Engineering</div>
+                <h3>Cloud-Native Patient Roster Extraction Using Azure Databricks</h3>
+                <p class="case-focus">Databricks SQL · Azure DevOps · Healthcare data integration — Bamboo Health roster</p>
+              </div>
+              <span class="case-status">Release requested Dec 2026</span>
+            </div>
+            <p class="body">Developed and tested a cloud-based patient roster extract for <strong>Bamboo Health</strong> using Azure Databricks and Epic Clarity — translating detailed demographic, insurance and provider-attribution requirements into Databricks SQL, integrated into the enterprise Data Extract notebook framework and managed through Azure DevOps.</p>
+            <div class="case-cols">
+              <div>
+                <h4>Eligibility logic</h4>
+                <ul>
+                  <li><strong>Demographic:</strong> adults aged 18+, living patients</li>
+                  <li><strong>Insurance:</strong> Medicare, Medicaid and self-pay, with active primary coverage and coverage-priority rules for patients holding multiple records</li>
+                  <li><strong>Attribution:</strong> PCP assignment, provider NPI and MSOW mappings; independent vs NM-affiliated provider classification</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Implementation</h4>
+                <ul>
+                  <li>Databricks SQL with CTE-based transformations and a global temporary view</li>
+                  <li>Notebook: <span class="mono">ntbk_bamboo_health_roster.py</span></li>
+                  <li>Extract filename convention: <span class="mono">nm_YYYYMMDD.csv</span></li>
+                  <li>Git feature branch and completed pull request in Azure DevOps; release requested <strong>December 10, 2026</strong></li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- ================= AI IN THE WORK ================= -->
+      <section id="ai" aria-labelledby="ai-h">
+        <div class="sec-head">
+          <span class="sec-tag">AI project</span>
+          <h2 id="ai-h">AI-powered data quality &amp; monitoring</h2>
+        </div>
+        <p class="sec-sub">An AI agent for pipeline monitoring, automated data-quality validation and clinical reporting checks, built on Copilot Studio, Power Automate and Azure Databricks.</p>
+        <article class="case-card">
+          <div class="case-head">
+            <div>
+              <div class="case-num">Lead project · Agentic AI</div>
+              <h3>AI-Powered Healthcare Data Quality &amp; Monitoring Agent</h3>
+              <p class="case-focus">Enterprise AI automation · Healthcare data engineering · Data observability</p>
+            </div>
+            <span class="case-status">Designed &amp; implemented</span>
+          </div>
+          <p class="body"><strong>The problem.</strong> Healthcare analytics teams rely on complex data pipelines, and missing records, duplicate patient information, pipeline failures and unexpected changes in clinical measures can all affect reporting. Traditional monitoring means manually investigating pipeline execution, validating datasets, comparing historical results and troubleshooting discrepancies — time-consuming work that delays failure identification and makes anomaly detection inconsistent.</p>
+          <p class="body"><strong>The solution.</strong> I designed and implemented an AI-powered data quality and monitoring agent using Microsoft Copilot Studio, Power Automate, Azure Databricks and Databricks Genie. It covers three functions:</p>
+          <div class="feat-list">
+            <div class="feat">
+              <div class="feat-t">Intelligent Pipeline Monitoring</div>
+              <p>Monitors pipeline execution, identifies failures and missing data, and supports investigation of execution issues.</p>
+            </div>
+            <div class="feat">
+              <div class="feat-t">Automated Data Quality Validation</div>
+              <p>Identifies null values and missing records, detects duplicate records, evaluates inconsistencies and supports anomaly investigation.</p>
+            </div>
+            <div class="feat">
+              <div class="feat-t">Clinical Reporting Validation</div>
+              <p>Monitors unexpected changes in patient counts, supports numerator and denominator reconciliation, identifies discrepancies in clinical quality-measure outputs and assists with investigating reporting inconsistencies.</p>
+            </div>
+          </div>
+          <div class="case-full">
+            <h4>Results &amp; impact</h4>
+            <ul style="margin: 0; padding: 0 0 0 18px; color: var(--ink-2); font-size: 0.93rem;">
+              <li style="margin-top: 4px;">Reduced manual monitoring and validation effort</li>
+              <li style="margin-top: 4px;">Identified issues before they affected reporting</li>
+              <li style="margin-top: 4px;">Accelerated investigation of pipeline failures</li>
+            </ul>
+          </div>
+          <div class="methods" aria-label="Technologies used">
+            <span class="chip">Microsoft Copilot Studio</span>
+            <span class="chip">Power Automate</span>
+            <span class="chip">Azure Databricks</span>
+            <span class="chip">Databricks AI/Genie</span>
+            <span class="chip">SQL</span>
+            <span class="chip">Epic Clarity</span>
+          </div>
+        </article>
+      </section>
+
+
+
+      <!-- ================= EXPERIENCE ================= -->
+      <section id="experience" aria-labelledby="exp-h">
+        <div class="sec-head">
+          <span class="sec-tag">Experience</span>
+          <h2 id="exp-h">One health system, three roles deep</h2>
+        </div>
+        <p class="sec-sub">Northwestern Medicine, April 2021 to present — Epic Clarity pipelines, enterprise ETL and executive BI delivery across clinical, compliance and product teams.</p>
+
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-when">Jun 2023 — Present</div>
+            <div class="tl-body">
+              <h3>Analytics Developer</h3>
+              <div class="tl-org">Northwestern Medicine</div>
+              <p>
+                Own Epic Clarity pipelines, enterprise ETL and executive BI for clinical, compliance and product
+                leadership — the team's go-to SME for Epic data, SQL optimization and BI development.
+              </p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-when">Feb 2022 — May 2023</div>
+            <div class="tl-body">
+              <h3>Analytics Consultant</h3>
+              <div class="tl-org">Northwestern Medicine</div>
+              <p>
+                Built the enterprise TFUPD and readmissions reporting framework, alongside Clarity extracts,
+                SSIS ETL pipelines and stored-procedure tuning for enterprise reporting.
+              </p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-when">Apr 2021 — Jan 2022</div>
+            <div class="tl-body">
+              <h3>Analytics Intern</h3>
+              <div class="tl-org">Northwestern Medicine</div>
+              <p>
+                Supported Epic Clarity reporting and enterprise BI delivery for clinical and business teams.
+              </p>
+              <ul class="tl-duties">
+                <li>Wrote SQL queries against Epic Clarity to support data extracts and ad-hoc reporting.</li>
+                <li>Assisted with SSIS pipelines, stored procedures and report validation.</li>
+                <li>Supported Power BI and SSRS reporting for clinical, compliance and product teams.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="metrics-head">Quantified impact</h3>
+        <p class="metrics-sub">Scale and results from the Northwestern Medicine work — extracts, pipelines and performance work that replaced manual effort and improved reliability.</p>
+        <div class="metrics-grid">
+          <div class="metric">
+            <div class="m-num">50+</div>
+            <div class="m-lbl">Clarity extracts</div>
+            <div class="m-detail">Epic Clarity extracts built and maintained for enterprise reporting.</div>
+          </div>
+          <div class="metric">
+            <div class="m-num">15+</div>
+            <div class="m-lbl">SSIS pipelines</div>
+            <div class="m-detail">Enterprise ETL pipelines built in SSIS.</div>
+          </div>
+          <div class="metric">
+            <div class="m-num">30+</div>
+            <div class="m-lbl">Stored procedures tuned</div>
+            <div class="m-detail">With about 60% runtime reduction from tuning.</div>
+          </div>
+          <div class="metric">
+            <div class="m-num coral">~70%</div>
+            <div class="m-lbl">Reporting errors down</div>
+          </div>
+          <div class="metric">
+            <div class="m-num">15+</div>
+            <div class="m-lbl">C-suite reports &amp; dashboards</div>
+            <div class="m-detail">Executive reports and dashboards delivered for senior leadership.</div>
+          </div>
+          <div class="metric">
+            <div class="m-num coral">20+ hrs/week</div>
+            <div class="m-lbl">Manual extraction eliminated</div>
+            <div class="m-detail">Across four business units.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SKILLS ================= -->
+      <section id="skills" aria-labelledby="skills-h">
+        <div class="sec-head">
+          <span class="sec-tag">Skills</span>
+          <h2 id="skills-h">The stack, as used in production</h2>
+        </div>
+        <p class="sec-sub">The tools behind these projects, grouped by how they are used.</p>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+              Data engineering
+            </h3>
+            <ul>
+              <li><span>Epic Clarity pipelines</span><span class="yrs">SME</span></li>
+              <li><span>Enterprise ETL · SSIS</span></li>
+              <li><span>Databricks · Delta Lake · Notebooks</span></li>
+              <li><span>Snowflake</span></li>
+              <li><span>Azure DevOps</span></li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15v3M12 10v8M17 6v12"/></svg>
+              BI &amp; reporting
+            </h3>
+            <ul>
+              <li><span>Power BI — executive BI delivery</span></li>
+              <li><span>Tableau</span></li>
+              <li><span>SSRS</span></li>
+              <li><span>SQL optimization</span></li>
+              <li><span>Google Analytics</span></li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
+              Languages &amp; tools
+            </h3>
+            <ul>
+              <li><span>SQL</span><span class="yrs">5 yrs</span></li>
+              <li><span>Python</span></li>
+              <li><span>MS Excel — advanced</span><span class="yrs">3+ yrs</span></li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              Analytics &amp; statistics
+            </h3>
+            <ul>
+              <li><span>Logistic regression · ROC-AUC</span></li>
+              <li><span>Risk stratification &amp; scoring validation</span></li>
+              <li><span>Chi-square · correlation</span></li>
+              <li><span>Translating findings for clinical audiences</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CERTS & EDUCATION ================= -->
+      <section id="credentials" aria-labelledby="cred-h">
+        <div class="sec-head">
+          <span class="sec-tag">Credentials</span>
+          <h2 id="cred-h">Certifications &amp; education</h2>
+        </div>
+        
+        <div class="two-col">
+          <div class="plain-card">
+            <h3>Certifications</h3>
+            <ul>
+              <li>
+                <div class="item-t">Epic Clarity Data Model</div>
+                <div class="item-s">Certified · December 2026</div>
+              </li>
+              <li>
+                <div class="item-t">Epic Caboodle Data Model</div>
+                <div class="item-s">Certified · December 2026</div>
+              </li>
+              <li>
+                <div class="item-t">Microsoft Certified: Power BI Data Analyst Associate</div>
+              </li>
+            </ul>
+          </div>
+          <div class="plain-card">
+            <h3>Education</h3>
+            <ul>
+              <li>
+                <div class="item-t">M.S. Information Management (Data Science &amp; Analytics)</div>
+                <div class="item-s">University of Illinois Urbana-Champaign · August 2020 – December 2021</div>
+              </li>
+              <li>
+                <div class="item-t">B.S. Information Science and Technology</div>
+                <div class="item-s">University of Wisconsin–Milwaukee · September 2016 – May 2020</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <div class="contact-band">
+        <div>
+          <h2>Hiring for a senior analytics role?</h2>
+          <p>Open to Senior Analytics Developer roles. Email is the fastest way to reach me.</p>
+          <div class="copy-note" id="copy-note" role="status" aria-live="polite"></div>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:saijayanthchittajallu@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            saijayanthchittajallu@gmail.com
+          </a>
+          <button class="btn btn-ghost" type="button" id="copy-email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Copy email
+          </button>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/sai-jayanth-chittajallu-a6a375161" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+            LinkedIn
+          </a>
+          <a class="btn btn-ghost" href="assets/sai-jayanth-chittajallu-resume.pdf" download="Sai-Jayanth-Chittajallu-Resume.pdf">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download resume (PDF)
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <span>Sai Jayanth Chittajallu · Dallas, Texas</span>
+        <span>Analytics Developer, Northwestern Medicine</span>
+      </div>
+    </footer>
+
+    <script>
+      // ---- Single source of data for the chart and labels ----
+      // High-risk vs low-risk outcome rates from the Complex Risk Score
+      // Assessment. rr is computed from the two rates, never typed twice.
+      var OUTCOMES = [
+        { label: "30-day readmissions", low: 8,  high: 24 },
+        { label: "Mortality",           low: 3,  high: 12 },
+        { label: "Inpatient admissions", low: 15, high: 42 },
+        { label: "ED visits",           low: 18, high: 45 }
+      ];
+      OUTCOMES.forEach(function (o) { o.rr = o.high / o.low; });
+
+      var NS = "http://www.w3.org/2000/svg";
+      function el(name, attrs, text) {
+        var n = document.createElementNS(NS, name);
+        for (var k in attrs) n.setAttribute(k, attrs[k]);
+        if (text != null) n.textContent = text;
+        return n;
+      }
+      function cssVar(name) {
+        return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+      }
+
+      var chartBox = document.getElementById("chart-box");
+      var chartTitle = document.getElementById("chart-title");
+      var chartNote = document.getElementById("chart-note");
+      var chartLegend = document.getElementById("chart-legend");
+      var mode = "rates";
+
+      function drawChart() {
+        var teal = cssVar("--teal"), coral = cssVar("--coral"),
+            ink2 = cssVar("--ink-2"), ink3 = cssVar("--ink-3"), line = cssVar("--line");
+
+        var W = 680, H = 372;
+        var mL = 46, mR = 14, mT = 26, mB = 58;
+        var plotW = W - mL - mR, plotH = H - mT - mB;
+
+        var svg = el("svg", { viewBox: "0 0 " + W + " " + H, role: "img" });
+
+        var maxVal, ticks, fmt;
+        if (mode === "rates") {
+          maxVal = Math.ceil(Math.max.apply(null, OUTCOMES.map(function (o) { return o.high; })) / 10) * 10; // 50
+          ticks = [0, 10, 20, 30, 40, 50];
+          fmt = function (v) { return v + "%"; };
+        } else {
+          maxVal = Math.ceil(Math.max.apply(null, OUTCOMES.map(function (o) { return o.rr; }))); // 4
+          ticks = [0, 1, 2, 3, 4];
+          fmt = function (v) { return v.toFixed(1) + "×"; };
+        }
+        function y(v) { return mT + plotH - (v / maxVal) * plotH; }
+
+        // Gridlines + y-axis tick labels
+        ticks.forEach(function (t) {
+          svg.appendChild(el("line", {
+            x1: mL, x2: W - mR, y1: y(t), y2: y(t),
+            stroke: line, "stroke-width": 1
+          }));
+          var lbl = el("text", {
+            x: mL - 8, y: y(t) + 4, "text-anchor": "end",
+            "font-size": 12, fill: ink3, "font-family": "'IBM Plex Mono', monospace"
+          }, fmt(t));
+          svg.appendChild(lbl);
+        });
+
+        var groupW = plotW / OUTCOMES.length;
+
+        if (mode === "rr") {
+          // Baseline reference at 1.0x = the low-risk group's own rate
+          svg.appendChild(el("line", {
+            x1: mL, x2: W - mR, y1: y(1), y2: y(1),
+            stroke: teal, "stroke-width": 1.5, "stroke-dasharray": "5 4"
+          }));
+          var ref = el("text", {
+            x: W - mR, y: y(1) - 7, "text-anchor": "end",
+            "font-size": 11.5, fill: teal, "font-weight": 700,
+            stroke: cssVar("--surface"), "stroke-width": 4, "paint-order": "stroke"
+          }, "Low-risk baseline (1.0×)");
+          svg.appendChild(ref);
+        }
+
+        OUTCOMES.forEach(function (o, i) {
+          var cx = mL + groupW * i + groupW / 2;
+
+          if (mode === "rates") {
+            var bw = Math.min(44, groupW * 0.3), gap = 8;
+            var lx = cx - bw - gap / 2, hx = cx + gap / 2;
+            svg.appendChild(el("rect", { x: lx, y: y(o.low), width: bw, height: y(0) - y(o.low), rx: 4, fill: teal }));
+            svg.appendChild(el("rect", { x: hx, y: y(o.high), width: bw, height: y(0) - y(o.high), rx: 4, fill: coral }));
+            svg.appendChild(el("text", { x: lx + bw / 2, y: y(o.low) - 7, "text-anchor": "middle", "font-size": 13, "font-weight": 700, fill: teal, "font-family": "'IBM Plex Mono', monospace" }, o.low + "%"));
+            svg.appendChild(el("text", { x: hx + bw / 2, y: y(o.high) - 7, "text-anchor": "middle", "font-size": 13, "font-weight": 700, fill: coral, "font-family": "'IBM Plex Mono', monospace" }, o.high + "%"));
+          } else {
+            var bw2 = Math.min(58, groupW * 0.42);
+            var x = cx - bw2 / 2;
+            svg.appendChild(el("rect", { x: x, y: y(o.rr), width: bw2, height: y(0) - y(o.rr), rx: 4, fill: coral }));
+            svg.appendChild(el("text", { x: cx, y: y(o.rr) - 7, "text-anchor": "middle", "font-size": 13.5, "font-weight": 700, fill: coral, "font-family": "'IBM Plex Mono', monospace" }, o.rr.toFixed(1) + "×"));
+          }
+
+          // Category label (wrapped to two lines max, never truncated)
+          var words = o.label.split(" ");
+          var lines = [], cur = "";
+          words.forEach(function (w) {
+            if ((cur + " " + w).trim().length > 16 && cur) { lines.push(cur); cur = w; }
+            else { cur = (cur + " " + w).trim(); }
+          });
+          if (cur) lines.push(cur);
+          lines.forEach(function (ln, li) {
+            svg.appendChild(el("text", {
+              x: cx, y: H - mB + 22 + li * 15, "text-anchor": "middle",
+              "font-size": 12, fill: ink2, "font-weight": 600
+            }, ln));
+          });
+        });
+
+        // Baseline axis
+        svg.appendChild(el("line", { x1: mL, x2: W - mR, y1: y(0), y2: y(0), stroke: ink3, "stroke-width": 1.2 }));
+
+        chartBox.innerHTML = "";
+        chartBox.appendChild(svg);
+
+        if (mode === "rates") {
+          chartTitle.textContent = "Outcome rates by risk group";
+          chartNote.innerHTML = "Rates are the share of patients in each risk group experiencing the outcome. All four comparisons: <span class=\"mono\">p &lt; 0.05</span>.";
+          chartLegend.style.display = "";
+        } else {
+          chartTitle.textContent = "How much more likely — high-risk vs low-risk";
+          chartNote.innerHTML = "Relative risk computed from the rates above (high-risk rate ÷ low-risk rate). All four comparisons: <span class=\"mono\">p &lt; 0.05</span>.";
+          chartLegend.style.display = "none";
+        }
+      }
+
+      // ---- Toggle ----
+      var btnRates = document.getElementById("btn-rates");
+      var btnRr = document.getElementById("btn-rr");
+      function setMode(m) {
+        mode = m;
+        btnRates.setAttribute("aria-pressed", m === "rates" ? "true" : "false");
+        btnRr.setAttribute("aria-pressed", m === "rr" ? "true" : "false");
+        drawChart();
+      }
+      btnRates.addEventListener("click", function () { setMode("rates"); });
+      btnRr.addEventListener("click", function () { setMode("rr"); });
+
+      drawChart();
+      // Redraw if the OS theme flips while the page is open (SVG uses palette vars)
+      if (window.matchMedia) {
+        var mq = window.matchMedia("(prefers-color-scheme: dark)");
+        if (mq.addEventListener) mq.addEventListener("change", drawChart);
+      }
+
+      // ---- Copy email ----
+      var copyBtn = document.getElementById("copy-email");
+      var copyNote = document.getElementById("copy-note");
+      copyBtn.addEventListener("click", function () {
+        var email = "saijayanthchittajallu@gmail.com";
+        function done() { copyNote.textContent = "Email address copied."; }
+        function fallback() {
+          var ta = document.createElement("textarea");
+          ta.value = email;
+          ta.style.position = "fixed"; ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand("copy"); done(); }
+          catch (e) { copyNote.textContent = email; }
+          document.body.removeChild(ta);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(done, fallback);
+        } else { fallback(); }
+      });
+    </script>
+  </body>
+</html>
